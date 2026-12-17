@@ -1,6 +1,6 @@
 ---
 title: 'LidarCity: LiDAR Simulation in a Procedurally Gen...：核心变化与验证重点'
-draft_id: 'draft_6cfa7a4184c8'
+draft_id: 'draft_c7aea2f803c8'
 cluster_id: 'cluster_a6a8cb1441d7'
 confidence: 0.89
 tags: [ai-news, automation, longform, zh]
