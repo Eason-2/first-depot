@@ -1,32 +1,30 @@
 ---
 title: 'Upload your agent logs to accelerate open-source...：核心变化与验证重点'
-draft_id: 'draft_f9d676d9dc77'
+draft_id: 'draft_24a0db36ea5a'
 cluster_id: 'cluster_70946fb1a4f6'
-confidence: 0.92
+confidence: 0.88
 tags: [ai-news, automation, longform, zh]
 sources:
   - 'https://commontraces.org/'
-  - 'https://arxiv.org/abs/2612.31345v1'
-  - 'https://www.jonat.li/writing/share-your-traces'
 ---
 
 # Upload your agent logs to accelerate open-source...：核心变化与验证重点
 
 ## 先说我的判断
 
-这篇不从泛泛的行业趋势谈起，而是先检查本轮资料能支持哪些结论。本轮聚焦“Upload your agent logs to accelerate open-source LLM research”，聚类评分为 71.7/100。资料来自 2 个来源渠道，构成为 hackernews 2 条、arxiv 1 条；证据形态包括 社区讨论 2 条、研究 1 条。
+这篇不从泛泛的行业趋势谈起，而是先检查本轮资料能支持哪些结论。本轮聚焦“Upload your agent logs to accelerate open-source LLM research”，聚类评分为 68.3/100。资料来自 1 个来源渠道，构成为 hackernews 1 条；证据形态包括 社区讨论 1 条。
 
-对“Upload your agent logs to accelerate open-source LLM research”而言，这些材料的平均 AI 相关度为 0.45，平均可信度为 0.73。公开互动数据合计约 977 个赞、177 条评论，可用于观察讨论强度，但不能替代产品效果或研究结论。因此，下面的判断会把已知事实、推断和待验证项明确分开。
+对“Upload your agent logs to accelerate open-source LLM research”而言，这些材料的平均 AI 相关度为 0.50，平均可信度为 0.65。公开互动数据合计约 667 个赞、240 条评论，可用于观察讨论强度，但不能替代产品效果或研究结论。因此，下面的判断会把已知事实、推断和待验证项明确分开。
 
 ## 我先把关键事实摆出来
 
-- Upload your agent logs to accelerate open-source LLM research（hackernews，2026-12-21）。公开资料给出的细节并不完整，所以更需要在真实业务里做二次验证。 相关度 0.50，可信度 0.65。
+- Upload your agent logs to accelerate open-source LLM research（hackernews，2026-12-21）。See also https://www.jonat.li/writing/share-your-traces 相关度 0.50，可信度 0.65。
 
 ## 为什么这件事不只是热度问题
 
 这一版先用“基线对照”检查主题，不急着扩展到所有业务场景。围绕“Upload your agent logs to accelerate open-source LLM research”，需要保留来源之间的证据差异。目前只有“Upload your agent logs to accelerate open-source LLM research”这一条核心材料，缺少第二来源对它的关键结论进行交叉验证。
 
-以“基线对照”为观察轴，整体相关度均值为 0.45，说明这些材料与主题的贴合度较高；可信度均值为 0.73，来源间差值为 0.00。社区讨论适合暴露问题，却容易受样本选择和情绪影响，关键说法仍需回到一手资料确认。现阶段对“Upload your agent logs to accelerate open-source LLM research”更稳妥的结论是：它值得进入验证队列，但价值大小仍要由具体场景、基线数据和失败样本决定。
+以“基线对照”为观察轴，整体相关度均值为 0.50，说明这些材料与主题的贴合度较高；可信度均值为 0.65，来源间差值为 0.00。社区讨论适合暴露问题，却容易受样本选择和情绪影响，关键说法仍需回到一手资料确认。现阶段对“Upload your agent logs to accelerate open-source LLM research”更稳妥的结论是：它值得进入验证队列，但价值大小仍要由具体场景、基线数据和失败样本决定。
 
 ## 如果你真要做，可以先从这几步开始
 
@@ -38,9 +36,9 @@ sources:
 
 ## 最容易踩的坑
 
-- 来源集中：hackernews 占 2/3 条；从“基线对照”看，转述同一公告不能算独立旁证。
-- 证据强度：平均相关度 0.45 与平均可信度 0.73 只是筛选信号，无法单独证明“Upload your agent logs to accelerate open-source LLM research”在“基线对照”上有效。
-- 热度误读：“Upload your agent logs to accelerate open-source LLM research”现有 977 个赞和 177 条评论只能反映关注度，不能证明效果、成本或稳定性。
+- 来源集中：hackernews 占 1/1 条；从“基线对照”看，转述同一公告不能算独立旁证。
+- 证据强度：平均相关度 0.50 与平均可信度 0.65 只是筛选信号，无法单独证明“Upload your agent logs to accelerate open-source LLM research”在“基线对照”上有效。
+- 热度误读：“Upload your agent logs to accelerate open-source LLM research”现有 667 个赞和 240 条评论只能反映关注度，不能证明效果、成本或稳定性。
 - 样本偏差：“Upload your agent logs to accelerate open-source LLM research”的发言者不代表全部用户，活跃讨论也可能由少数高频账号贡献。
 - 转述风险：社区对“Upload your agent logs to accelerate open-source LLM research”的截图和二手描述可能遗漏版本、配置与触发条件，应追溯原始链接。
 
@@ -50,8 +48,14 @@ sources:
 
 同时跟踪“Upload your agent logs to accelerate open-source LLM research”涉及的限制是否被后续版本修正，并为“基线对照”补充至少一个独立来源。当一手说明、实测数据和外部反馈能够互相解释时，再决定扩大投入；如果三者冲突，就把冲突本身记录为下一轮要验证的问题。
 
+## 仍待确认的证据
+- “Upload your agent logs to accelerate open-source LLM research”目前提供的是社区讨论线索；下一步需要核对其原始数据、适用版本和发布日期（2026-12-21）。
+- 对“Upload your agent logs to accelerate open-source LLM research”的“基线对照”判断，应至少补齐一项可重复实验、一个失败案例和一个独立来源。
+- 主动寻找“Upload your agent logs to accelerate open-source LLM research”在“基线对照”上的反证：检查效果下降、成本上升或无法复现的记录，并说明环境差异。
+- 核对“Upload your agent logs to accelerate open-source LLM research”的时间边界，确认版本变化是否会让当前“基线对照”结论失效。
+- 建立“Upload your agent logs to accelerate open-source LLM research”的“基线对照”决策记录：分别写下已确认事实、基于事实的推断和仍未知的信息；未知项没有补齐前，不把试验结论扩展到生产环境。
+- 给“Upload your agent logs to accelerate open-source LLM research”设置“基线对照”复核日期：到期后重新检查原始链接、版本说明与反例，过期判断不直接沿用。
+
 ## 参考资料
 
 - [1] Upload your agent logs to accelerate open-source LLM research - https://commontraces.org/
-- [2] AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning - https://arxiv.org/abs/2612.31345v1
-- [3] Don't cancel your subscriptions, open-source your traces - https://www.jonat.li/writing/share-your-traces
