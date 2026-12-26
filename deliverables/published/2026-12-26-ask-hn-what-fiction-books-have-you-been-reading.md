@@ -1,6 +1,6 @@
 ---
 title: 'Ask HN: What fiction books have you been reading...：核心变化与验证重点'
-draft_id: 'draft_cfebb75f8cd9'
+draft_id: 'draft_d6053054d45c'
 cluster_id: 'cluster_248a66429246'
 confidence: 0.82
 tags: [ai-news, automation, longform, zh]
@@ -13,9 +13,9 @@ sources:
 
 ## 先说我的判断
 
-这篇不从泛泛的行业趋势谈起，而是先检查本轮资料能支持哪些结论。本轮聚焦“Ask HN: What fiction books have you been reading in 2026?”，聚类评分为 61.7/100。资料来自 2 个来源渠道，构成为 hackernews 1 条、arxiv 1 条；证据形态包括 社区讨论 1 条、研究 1 条。
+这篇不从泛泛的行业趋势谈起，而是先检查本轮资料能支持哪些结论。本轮聚焦“Ask HN: What fiction books have you been reading in 2026?”，聚类评分为 62.3/100。资料来自 2 个来源渠道，构成为 hackernews 1 条、arxiv 1 条；证据形态包括 社区讨论 1 条、研究 1 条。
 
-对“Ask HN: What fiction books have you been reading in 2026?”而言，这些材料的平均 AI 相关度为 0.42，平均可信度为 0.82。公开互动数据合计约 152 个赞、317 条评论，可用于观察讨论强度，但不能替代产品效果或研究结论。因此，下面的判断会把已知事实、推断和待验证项明确分开。
+对“Ask HN: What fiction books have you been reading in 2026?”而言，这些材料的平均 AI 相关度为 0.42，平均可信度为 0.82。公开互动数据合计约 362 个赞、580 条评论，可用于观察讨论强度，但不能替代产品效果或研究结论。因此，下面的判断会把已知事实、推断和待验证项明确分开。
 
 ## 我先把关键事实摆出来
 
@@ -39,7 +39,7 @@ sources:
 
 - 来源集中：hackernews 占 1/2 条；从“基线对照”看，转述同一公告不能算独立旁证。
 - 证据强度：平均相关度 0.42 与平均可信度 0.82 只是筛选信号，无法单独证明“Ask HN: What fiction books have you been reading in 2026?”在“基线对照”上有效。
-- 热度误读：“Ask HN: What fiction books have you been reading in 2026?”现有 152 个赞和 317 条评论只能反映关注度，不能证明效果、成本或稳定性。
+- 热度误读：“Ask HN: What fiction books have you been reading in 2026?”现有 362 个赞和 580 条评论只能反映关注度，不能证明效果、成本或稳定性。
 - 样本偏差：“Ask HN: What fiction books have you been reading in 2026?”的发言者不代表全部用户，活跃讨论也可能由少数高频账号贡献。
 - 转述风险：社区对“Ask HN: What fiction books have you been reading in 2026?”的截图和二手描述可能遗漏版本、配置与触发条件，应追溯原始链接。
 
