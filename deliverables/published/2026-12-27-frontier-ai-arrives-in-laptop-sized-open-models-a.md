@@ -1,6 +1,6 @@
 ---
 title: 'Frontier AI arrives in laptop-sized open models a...：核心变化与验证重点'
-draft_id: 'draft_c656a6caacc1'
+draft_id: 'draft_165d279a09d4'
 cluster_id: 'cluster_abd95f56acdb'
 confidence: 0.88
 tags: [ai-news, automation, longform, zh]
@@ -18,7 +18,7 @@ sources:
 
 这篇不从泛泛的行业趋势谈起，而是先检查本轮资料能支持哪些结论。本轮聚焦“Frontier AI arrives in laptop-sized open models approximately 11 months later”，聚类评分为 68.3/100。资料来自 2 个来源渠道，构成为 arxiv 4 条、hackernews 1 条；证据形态包括 研究 4 条、社区讨论 1 条。
 
-对“Frontier AI arrives in laptop-sized open models approximately 11 months later”而言，这些材料的平均 AI 相关度为 0.65，平均可信度为 0.85。公开互动数据合计约 810 个赞、343 条评论，可用于观察讨论强度，但不能替代产品效果或研究结论。因此，下面的判断会把已知事实、推断和待验证项明确分开。
+对“Frontier AI arrives in laptop-sized open models approximately 11 months later”而言，这些材料的平均 AI 相关度为 0.65，平均可信度为 0.85。公开互动数据合计约 1031 个赞、403 条评论，可用于观察讨论强度，但不能替代产品效果或研究结论。因此，下面的判断会把已知事实、推断和待验证项明确分开。
 
 ## 我先把关键事实摆出来
 
@@ -42,7 +42,7 @@ sources:
 
 - 来源集中：arxiv 占 4/5 条；从“基线对照”看，转述同一公告不能算独立旁证。
 - 证据强度：平均相关度 0.65 与平均可信度 0.85 只是筛选信号，无法单独证明“Frontier AI arrives in laptop-sized open models approximately 11 months later”在“基线对照”上有效。
-- 热度误读：“Frontier AI arrives in laptop-sized open models approximately 11 months later”现有 810 个赞和 343 条评论只能反映关注度，不能证明效果、成本或稳定性。
+- 热度误读：“Frontier AI arrives in laptop-sized open models approximately 11 months later”现有 1031 个赞和 403 条评论只能反映关注度，不能证明效果、成本或稳定性。
 - 外部有效性：关于“Frontier AI arrives in laptop-sized open models approximately 11 months later”的实验结果可能依赖特定数据集与硬件，换到业务数据后需要重新测量。
 - 复现风险：若“Frontier AI arrives in laptop-sized open models approximately 11 months later”没有公开代码、随机种子或完整参数，单次高分不足以支持工程选型。
 
