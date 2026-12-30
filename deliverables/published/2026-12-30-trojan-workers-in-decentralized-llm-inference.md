@@ -1,6 +1,6 @@
 ---
 title: 'Trojan Workers in Decentralized LLM Inference：核心变化与验证重点'
-draft_id: 'draft_02c922524742'
+draft_id: 'draft_8c8ff7c9daa3'
 cluster_id: 'cluster_453491d7d651'
 confidence: 0.86
 tags: [ai-news, automation, longform, zh]
